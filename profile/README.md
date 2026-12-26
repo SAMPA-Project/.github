@@ -18,22 +18,22 @@
 
 **[SAMPA3D.SI](https://sampa3d.si/)** is a free 3D visualization of the project's pilots results.
 - **Three areas of 20 km² each:** Maribor, Koper and Triglav National Park (Pokljuka)
-- **Hour by hour:** surface temperature, solar potential, net thermal radiation and local wind on 21 June and 21 December 2024; snow cover in Maribor and the park; an estimate of PM10 particles in Maribor on a day of high pollution
+- **Hour by hour:** surface temperature, solar potential, net thermal radiation and local wind on 18 June and 21 December 2024; snow cover in Maribor and the park; an estimate of PM10 particles in Maribor on a day of high pollution
 
 Click a picture to open the same view in the map.
 
 <table>
   <tr>
     <td width="50%"><a href="https://sampa3d.si/#area=maribor&amp;band=solar_potential&amp;day=2024-12-21&amp;hour=12&amp;view=549700.0,157650.0,1100.0,-30.0,34.0"><img alt="Solar potential in the centre of Maribor on 21 December 2024 at noon: sunlit roofs in red, long shadows in dark blue" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/solar-potential-maribor.jpg"></a><br><b>Solar potential</b>, Maribor, 21 December 2024, 12:00</td>
-    <td width="50%"><a href="https://sampa3d.si/#area=koper&amp;band=lst&amp;day=2024-06-21&amp;hour=13&amp;view=400900.0,46050.0,1500.0,20.0,33.0"><img alt="Surface temperature in Koper on 21 June 2024 at 13:00: the old town warmer than the green areas around it" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/surface-temperature-koper.jpg"></a><br><b>Surface temperature</b>, Koper, 21 June 2024, 13:00</td>
+    <td width="50%"><a href="https://sampa3d.si/#area=koper&amp;band=lst&amp;day=2024-06-18&amp;hour=13&amp;view=400900.0,46050.0,1500.0,20.0,33.0"><img alt="Surface temperature in Koper on 18 June 2024 at 13:00: the old town warmer than the green areas around it" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/surface-temperature-koper.jpg"></a><br><b>Surface temperature</b>, Koper, 18 June 2024, 13:00</td>
   </tr>
   <tr>
-    <td><a href="https://sampa3d.si/#area=maribor&amp;band=wind_local&amp;day=2024-06-21&amp;hour=13&amp;view=549800.0,157400.0,1300.0,30.0,35.0"><img alt="Local wind speed in Maribor on 21 June 2024 at 13:00: roofs in the wind, streets and courtyards sheltered" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/local-wind-maribor.jpg"></a><br><b>Local wind speed</b>, Maribor, 21 June 2024, 13:00</td>
-    <td><a href="https://sampa3d.si/#area=maribor&amp;band=net_thermal&amp;day=2024-06-21&amp;hour=13&amp;view=549700.0,157500.0,1200.0,-10.0,34.0"><img alt="Net thermal radiation in Maribor on 21 June 2024 at 13:00: hot roofs and roads give off the most" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/thermal-radiation-maribor.jpg"></a><br><b>Net thermal radiation</b>, Maribor, 21 June 2024, 13:00</td>
+    <td><a href="https://sampa3d.si/#area=maribor&amp;band=wind_local&amp;day=2024-06-18&amp;hour=13&amp;view=549800.0,157400.0,1300.0,30.0,35.0"><img alt="Local wind speed in Maribor on 18 June 2024 at 13:00: roofs in the wind, streets and courtyards sheltered" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/local-wind-maribor.jpg"></a><br><b>Local wind speed</b>, Maribor, 18 June 2024, 13:00</td>
+    <td><a href="https://sampa3d.si/#area=maribor&amp;band=net_thermal&amp;day=2024-06-18&amp;hour=13&amp;view=549700.0,157500.0,1200.0,-10.0,34.0"><img alt="Net thermal radiation in Maribor on 18 June 2024 at 13:00: hot roofs and roads give off the most" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/thermal-radiation-maribor.jpg"></a><br><b>Net thermal radiation</b>, Maribor, 18 June 2024, 13:00</td>
   </tr>
   <tr>
     <td><a href="https://sampa3d.si/#area=maribor&amp;band=snow_depth&amp;day=2026-02-23&amp;hour=12&amp;view=549700.0,158300.0,2000.0,-25.0,32.0"><img alt="Melting snow in Maribor on 23 February 2026 at noon: some roofs and slopes already bare" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/snow-maribor.jpg"></a><br><b>Snow cover</b>, Maribor, 23 February 2026, 12:00</td>
-    <td><a href="https://sampa3d.si/#area=triglav&amp;band=lst&amp;day=2024-06-21&amp;hour=13&amp;view=417150.0,134450.0,1100.0,-20.0,32.0"><img alt="Surface temperature on the Pokljuka plateau in Triglav National Park on 21 June 2024 at 13:00: buildings and roads warmer than the forest around them" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/surface-temperature-triglav.jpg"></a><br><b>Surface temperature</b>, Triglav National Park (Pokljuka), 21 June 2024, 13:00</td>
+    <td><a href="https://sampa3d.si/#area=triglav&amp;band=lst&amp;day=2024-06-18&amp;hour=13&amp;view=417150.0,134450.0,1100.0,-20.0,32.0"><img alt="Surface temperature on the Pokljuka plateau in Triglav National Park on 18 June 2024 at 13:00: buildings and roads warmer than the forest around them" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/surface-temperature-triglav.jpg"></a><br><b>Surface temperature</b>, Triglav National Park (Pokljuka), 18 June 2024, 13:00</td>
   </tr>
 </table>
 
