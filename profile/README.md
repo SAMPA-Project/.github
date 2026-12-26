@@ -1,29 +1,24 @@
-# SAMPA: the microclimate of every square metre
+# SAMPA: Spatio-temporal algorithms for microclimatic parameters assessment
 
-**Spatio-temporal algorithms for microclimatic parameters assessment** (ARIS J7-50095, October 2023 – September 2026)
+**Basic research project funded by ARIS under project no. J7-50095. Duration: October 2023 – September 2026**
 
 [![Open the 3D map](https://img.shields.io/badge/3D%20map-sampa3d.si-d32f2f)](https://sampa3d.si/)
 [![Project website](https://img.shields.io/badge/project-website-1f6feb)](https://gemma.feri.um.si/sampa/)
 [![Open data on Zenodo](https://img.shields.io/badge/open%20data-Zenodo-1682d4)](https://zenodo.org/communities/sampa)
 [![Models on Hugging Face](https://img.shields.io/badge/models-Hugging%20Face-ffcc4d)](https://huggingface.co/sampa-project)
 
-How hot does a roof get at noon in June? Which streets stay in the shade in December? Where does the snow melt first? SAMPA developed algorithms that answer such questions metre by metre and hour by hour, by running GPU simulations and deep learning on airborne LiDAR, satellite images and weather measurements.
+## SAMPA3D.si: explore the results in your browser
 
-## SAMPA3D: explore the results in your browser
-
-<a href="https://sampa3d.si/#area=maribor&amp;band=lst&amp;day=2024-06-21&amp;hour=13&amp;view=549800.0,157400.0,2400.0,-25.8,33.0">
+<a href="https://sampa3d.si/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/sampa3d-dark.jpg">
-    <img alt="SAMPA3D: 3D map of Maribor coloured by the simulated surface temperature on 21 June 2024 at 13:00 CET" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/sampa3d-light.jpg" width="100%">
+    <img alt="SAMPA3D.SI" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/sampa3d-light.jpg" width="100%">
   </picture>
 </a>
 
-**[sampa3d.si](https://sampa3d.si/)** is a free 3D map of the project's results, with nothing to install and no account. Fly over a town, drag the hour slider or press play, and point at any roof, street or meadow to read its value.
-
+**[SAMPA3D.SI](https://sampa3d.si/)** is a free 3D visualization of the project's pilots results.
 - **Three areas of 20 km² each:** Maribor, Koper and Triglav National Park (Pokljuka)
-- **Hour by hour:** surface temperature, solar potential, net thermal radiation and local wind on 21 June and 21 December 2024; snow cover in Maribor and the park; an estimate of [PM10 particles in Maribor](https://sampa3d.si/#area=maribor&band=pm10&day=2025-02-23&hour=19&view=549700.0,157500.0,1800.0,-25.0,34.0) on a day of high pollution
-- **Links to any view:** the address in the browser always holds the place, quantity, hour and camera, so you can share exactly what you see
-- **In English and Slovenian** ([slovenska različica](https://sampa3d.si/sl/))
+- **Hour by hour:** surface temperature, solar potential, net thermal radiation and local wind on 21 June and 21 December 2024; snow cover in Maribor and the park; an estimate of PM10 particles in Maribor on a day of high pollution
 
 Click a picture to open the same view in the map.
 
@@ -42,9 +37,8 @@ Click a picture to open the same view in the map.
   </tr>
 </table>
 
-<sub>Times are CET. The values are simulated, not measured, and PM10 is an estimate from measuring stations and the simulated wind. Rivers and the sea are simulated as thin surfaces, so their temperatures are not real water temperatures. Map data: CC BY 4.0.</sub>
 
-## Code
+## SAMPA Code
 
 **Simulation on the GPU**
 
@@ -71,9 +65,8 @@ Click a picture to open the same view in the map.
 | [UrbanView3D-1.0](https://github.com/SAMPA-Project/UrbanView3D-1.0) | Viewer for LiDAR data, 3D city models and simulation results |
 | [realtime-sensor-data-API](https://github.com/SAMPA-Project/realtime-sensor-data-API) | Sensor data from The Things Network into a database, served through an API |
 
-SolarGPU, LSTGPU and MeteoSensorsOpt are free for noncommercial use (PolyForm Noncommercial 1.0.0). Datasets are in the [SAMPA community on Zenodo](https://zenodo.org/communities/sampa), trained models on [Hugging Face](https://huggingface.co/sampa-project).
 
-## Journal articles
+## SAMPA Publications 
 
 - GPU-based solar irradiance estimation over digital surface models using structurally lossless viewshed compression. *Remote Sensing*, 2026. [doi:10.3390/rs18173044](https://doi.org/10.3390/rs18173044)
 - High-resolution urban-scale impact of retro-reflective façade materials on building thermal load. *Scientific Reports*, 2025. [doi:10.1038/s41598-025-30085-3](https://doi.org/10.1038/s41598-025-30085-3)
@@ -92,4 +85,3 @@ SAMPA was carried out by the [Faculty of Electrical Engineering and Computer Sci
 
 The project was funded by the [Slovenian Research and Innovation Agency (ARIS)](https://www.aris-rs.si/en/), project J7-50095.
 
-<sub>The map is derived from LiDAR data of CLSS, GURS (CC BY 4.0), weather data of ARSO (CC BY 4.0) and ERA5, and PM10 measurements of the Municipality of Maribor. Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains.</sub>
