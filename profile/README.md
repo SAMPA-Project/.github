@@ -33,7 +33,7 @@ Click a picture to open the same view in the map.
   </tr>
   <tr>
     <td><a href="https://sampa3d.si/#area=maribor&amp;band=snow_depth&amp;day=2026-02-23&amp;hour=12&amp;view=549700.0,158300.0,2000.0,-25.0,32.0"><img alt="Melting snow in Maribor on 23 February 2026 at noon: some roofs and slopes already bare" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/snow-maribor.jpg"></a><br><b>Snow cover</b>, Maribor, 23 February 2026, 12:00</td>
-    <td><a href="https://sampa3d.si/#area=triglav&amp;band=lst&amp;day=2024-06-18&amp;hour=13&amp;view=417150.0,134450.0,1100.0,-20.0,32.0"><img alt="Surface temperature on the Pokljuka plateau in Triglav National Park on 18 June 2024 at 13:00: buildings and roads warmer than the forest around them" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/surface-temperature-triglav.jpg"></a><br><b>Surface temperature</b>, Triglav National Park (Pokljuka), 18 June 2024, 13:00</td>
+    <td><a href="https://sampa3d.si/#area=maribor&amp;band=pm10&amp;day=2025-02-23&amp;hour=11&amp;view=549700.0,157700.0,2600.0,-25.0,36.0"><img alt="Estimated PM10 particles in Maribor on 23 February 2025 at 11:00, a day of high pollution: the highest values in the city centre, lower ones towards the west" src="https://raw.githubusercontent.com/SAMPA-Project/.github/main/profile/img/pm10-maribor.jpg"></a><br><b>PM10 particles</b>, Maribor, 23 February 2025, 11:00</td>
   </tr>
 </table>
 
